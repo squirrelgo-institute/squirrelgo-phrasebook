@@ -53,7 +53,7 @@ Open `www/index.html` in a browser (no build step). The top-level `index.html` r
 
 ## Install the APK
 
-The release file is [`SquirrelGoPhrasebook.apk`](https://github.com/squirelworks/LanguageStudentDesk/releases/latest/download/SquirrelGoPhrasebook.apk), the native app, package `com.squirelworks.squirrelgophrasebook`, signed with the committed debug key. The WebView shell is archived at `archive/webview/phrasebook/` and is not built. A test APK can be built by hand with the `SquirrelGo test APK` workflow, choosing `phrasebook-native`.
+The release file is [`SquirrelGoPhrasebook.apk`](https://github.com/squirrelgo-institute/squirrelgo-phrasebook/releases/latest/download/SquirrelGoPhrasebook.apk), the native app, package `com.squirelworks.squirrelgophrasebook`, signed with the committed debug key. The WebView shell is archived at `archive/webview/phrasebook/` and is not built. A test APK can be built by hand with the `SquirrelGo test APK` workflow, choosing `phrasebook-native`.
 
 - Package id: `com.squirelworks.squirrelgophrasebook`
 - Min Android: 7.0 (API 24)
